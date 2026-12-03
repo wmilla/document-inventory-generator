@@ -1,0 +1,27 @@
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Variables de entorno
+.env
+
+# Configuración local
+.vscode/
+
+# Reportes generados
+*.xlsx
+*.xls
+*.csv
+
+# Archivos temporales
+*.tmp
+~$*
+
+# Código de versiones anteriores
+legacy/
